@@ -1,3 +1,51 @@
+# 🚀 Mars Rover Üzerinde Edge Computing Destekli Kestirimci Bakım Sistemi
+
+**Edge AI · IoT · Gömülü Sistemler · Predictive Maintenance**
+
+Bu proje, **Mars Rover benzeri otonom kara araçları** için geliştirilmiş,  
+**uç bilişim (Edge Computing)** mimarisi üzerinde çalışan **kestirimci bakım ve yerel telemetri sistemi** sunar.
+
+Amaç; **yüksek gecikmeli, bağlantısı kesintili ortamlarda** (uzay görevleri, madenler, endüstriyel sahalar)  
+robotun **buluttan bağımsız**, **gerçek zamanlı** ve **otonom** karar verebilmesini sağlamaktır.
+
+---
+
+## 🧠 Problemin Tanımı
+
+- Mars–Dünya arası iletişim gecikmesi: **4–24 dakika**
+- Arıza sonrası müdahale → **çok geç**
+- Bulut bağımlılığı → **bağlantı koparsa sistem kör**
+- Etiketli arıza verisi → **yetersiz / dengesiz**
+
+---
+
+## 💡 Çözüm Yaklaşımı
+
+- ✅ **Edge AI (Uçta Yapay Zeka)**
+- ✅ **Kestirimci Bakım (Predictive Maintenance)**
+- ✅ **Offline-First Mimari**
+- ✅ **Gerçek Zamanlı Anomali Tespiti (<20ms)**
+
+Sensör verileri **doğrudan robot üzerinde** işlenir,  
+anormallikler **buluta gönderilmeden** tespit edilir ve  
+sistem **otonom olarak** güvenli moda geçer.
+
+---
+
+## 🏗️ Sistem Mimarisi
+Sensörler
+│
+▼
+Arduino Nano (ADC Köprüsü)
+│ USB Serial
+▼
+Raspberry Pi 4 (Edge Device)
+├─ FastAPI (REST + WebSocket)
+├─ PostgreSQL (Local DB)
+├─ Isolation Forest (Edge AI)
+▼
+React Dashboard (Web UI)
+
 
 ---
 
@@ -124,6 +172,6 @@
 - FastAPI · React · Scikit-learn · PostgreSQL Dokümantasyonları  
 
 ---
+<img width="600" height="382" alt="Ekran görüntüsü 2026-01-05 204415" src="https://github.com/user-attachments/assets/1d0c2471-9a6c-4dff-900b-83022e254d53" />
 
-<img width="600" height="382" alt="Ekran görüntüsü 2026-01-05 204415" src="https://github.com/user-attachments/assets/d69a520c-21f8-40ec-8709-8b245d4d6729" />
 
