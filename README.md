@@ -1,70 +1,129 @@
-# Getting Started with Create React App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+---
 
-## Available Scripts
+## 🔧 Donanım Bileşenleri
 
-In the project directory, you can run:
+### İşlemciler
+- **Raspberry Pi 4 (4GB)** – Edge AI + Sunucu
+- **Arduino Nano** – Analog sensör okuma
 
-### `npm start`
+### Güç & Sürüş
+- **BTS7960 (43A)** – Yüksek akım motor sürücü
+- **XL4015 DC-DC Buck Converter**
+- **3S LiPo Batarya**
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### Sensörler
+- **INA219** – Akım / Güç ölçümü  
+- **MPU6050** – Titreşim & Eğim  
+- **DHT11** – Sıcaklık & Nem  
+- **Ses Sensörü** – Akustik anomali  
+- **MQ Gaz Sensörü** – Batarya güvenliği  
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🧪 Yapay Zeka & Kestirimci Bakım
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Kullanılan Algoritma
+- **Isolation Forest (Unsupervised Learning)**
 
-### `npm run build`
+### Neden Isolation Forest?
+- Etiketli arıza verisine ihtiyaç duymaz
+- Dengesiz veri setleri için idealdir
+- Düşük işlemci gücüyle çalışır (Edge uyumlu)
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Kullanılan Özellikler (Features)
+- Akım (mA)
+- Titreşim (G)
+- Sıcaklık (°C)
+- Ses (dB)
+- Eğim (°)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Model Performansı
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+| Metrik | Değer |
+|------|------|
+| Accuracy | %98.1 |
+| Recall | %92.4 |
+| False Positive Rate | %3.2 |
+| Inference Time | 10–20 ms |
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 🖥️ Kullanıcı Arayüzü (Dashboard)
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- **React.js** tabanlı web arayüzü
+- **WebSocket** ile canlı telemetri
+- **Kayan pencere grafikler**
+- **Renk kodlu akıllı göstergeler**
+- **WASD + Buton kontrol**
+- **Acil Stop (Kill Switch)**
+- **Online / Offline durum takibi**
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 🗄️ Veritabanı
 
-## Learn More
+- **PostgreSQL (Local / Offline)**
+- Zaman serisi (Time-Series) sensör verileri
+- İnternet olmasa bile veri kaybı yok
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## ⚙️ Kullanılan Teknolojiler
 
-### Code Splitting
+### Backend & Embedded
+- Python 3
+- FastAPI
+- AsyncIO
+- PostgreSQL
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### Frontend
+- React.js
+- Recharts
+- Socket.io-client
 
-### Analyzing the Bundle Size
+### Yapay Zeka & Veri
+- Scikit-learn
+- Pandas
+- NumPy
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+## 👥 Ekip & Roller
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+| İsim | Rol |
+|----|----|
+| **Ebrar Kılıç** | Proje Yöneticisi & Gömülü Sistemler Lideri |
+| Mehmet Yener | Gömülü Yazılım & Entegrasyon |
+| Onur Meşe | Backend & Sunucu Mimari |
+| Elif Su Perişan | Ağ & İletişim |
+| Gizem Özbek | Frontend & UI/UX |
+| Beyza Demirtaş | Veri Görselleştirme |
+| Beyda Tura | Kontrol Sistemleri |
+| Fatma Merve Kılıçarslan | Yapay Zeka Model Geliştirici |
+| Tuğba Ertengi | Veri Analizi & Raporlama |
 
-### Advanced Configuration
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## ⭐ Öne Çıkan Özellikler
 
-### Deployment
+- 🚫 Bulut bağımlılığı yok  
+- ⚡ Milisaniyelik karar süresi  
+- 🤖 Otonom güvenlik mekanizması  
+- 📡 Offline çalışabilme  
+- 🧠 Edge AI entegrasyonu  
+- 🔐 Endüstriyel güvenlik yaklaşımı  
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+---
 
-### `npm run build` fails to minify
+## 📚 Kaynaklar
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- Liu et al. (2008) – *Isolation Forest*  
+- Shi et al. (2016) – *Edge Computing*  
+- Mobley (2002) – *Predictive Maintenance*  
+- FastAPI · React · Scikit-learn · PostgreSQL Dokümantasyonları  
+
+---
+
+<img width="600" height="382" alt="Ekran görüntüsü 2026-01-05 204415" src="https://github.com/user-attachments/assets/d69a520c-21f8-40ec-8709-8b245d4d6729" />
+
